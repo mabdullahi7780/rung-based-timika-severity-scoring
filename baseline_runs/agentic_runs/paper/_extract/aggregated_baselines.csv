@@ -1,0 +1,28 @@
+method,country,timika_mae_mean,timika_mae_std,n_seeds
+CheXzero-only (cavity x40),Romania,32.0,,1
+CheXzero-only (cavity x40),Moldova,35.03,,1
+CheXzero-only (cavity x40),Kazakhstan,27.22,,1
+TXV+CheXzero,Romania,24.02,,1
+TXV+CheXzero,Moldova,26.37,,1
+TXV+CheXzero,Kazakhstan,27.76,,1
+TXV-only (no cavity),Romania,37.15,,1
+TXV-only (no cavity),Moldova,37.47,,1
+TXV-only (no cavity),Kazakhstan,31.08,,1
+GroupDRO (TXV),Romania,23.54,1.85,5
+GroupDRO (TXV),Moldova,27.58,1.14,5
+GroupDRO (TXV),Kazakhstan,25.3,0.25,5
+Importance-Weighted (TXV),Romania,22.82,1.82,5
+Importance-Weighted (TXV),Moldova,28.18,1.37,5
+Importance-Weighted (TXV),Kazakhstan,25.25,0.78,5
+Ours: A1 (Single-Head ALP),Romania,26.74,,5
+Ours: A2 (Dual-Head),Romania,20.11,,5
+Ours: A3 (Dual-Task),Romania,19.96,,5
+Ours: Agentic Fusion+SpatCav,Romania,19.12,,5
+Ours: A1 (Single-Head ALP),Moldova,32.86,,5
+Ours: A2 (Dual-Head),Moldova,30.68,,5
+Ours: A3 (Dual-Task),Moldova,28.18,,5
+Ours: Agentic Fusion+SpatCav,Moldova,21.59,,5
+Ours: A1 (Single-Head ALP),Kazakhstan,27.69,,5
+Ours: A2 (Dual-Head),Kazakhstan,21.35,,5
+Ours: A3 (Dual-Task),Kazakhstan,19.46,,5
+Ours: Agentic Fusion+SpatCav,Kazakhstan,16.74,,5

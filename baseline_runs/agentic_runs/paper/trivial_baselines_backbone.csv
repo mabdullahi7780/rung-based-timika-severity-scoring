@@ -1,0 +1,7 @@
+method,held_out,n_test,timika_mae
+pool_mean,Romania,220,29.69072879104194
+pool_mean,Moldova,589,35.932982138795886
+pool_mean,Kazakhstan,399,33.239389802419325
+knn_only,Romania,220,20.673454545454543
+knn_only,Moldova,589,23.06370118845501
+knn_only,Kazakhstan,399,23.214135338345866
